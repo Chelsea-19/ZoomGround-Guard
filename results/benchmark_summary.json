@@ -1,0 +1,128 @@
+{
+  "dataset_label": "ScreenSpot-Pro (n=60) + Refusal (n=10)",
+  "dataset_repo": "likaixin/ScreenSpot-Pro",
+  "dataset_sha": "210e78d3844251110bff86c95835ebd37a6930fa",
+  "hardware_label": "NVIDIA L4 (22.0 GB, BF16)",
+  "paired_zoom_gain_label": "+11.7 pp (targets)",
+  "paired_all": {
+    "n_cases": 70,
+    "n_screenshots": 60,
+    "delta_b_minus_a": 0.1,
+    "ci_low": 0.0,
+    "ci_high": 0.2,
+    "improved_count": 10,
+    "regressed_count": 3,
+    "improved_ids": [
+      "autocad_windows_29",
+      "autocad_windows_13",
+      "autocad_windows_27",
+      "android_studio_macos_61",
+      "android_studio_macos_19",
+      "illustrator_windows_19",
+      "illustrator_windows_14",
+      "excel_macos_5",
+      "excel_macos_9",
+      "excel_macos_38"
+    ],
+    "regressed_ids": [
+      "blender_windows_25",
+      "blender_windows_49",
+      "excel_macos_46"
+    ]
+  },
+  "paired_targets_only": {
+    "n_cases": 60,
+    "n_screenshots": 60,
+    "delta_b_minus_a": 0.1167,
+    "ci_low": 0.0,
+    "ci_high": 0.2333,
+    "improved_count": 10,
+    "regressed_count": 3,
+    "improved_ids": [
+      "autocad_windows_29",
+      "autocad_windows_13",
+      "autocad_windows_27",
+      "android_studio_macos_61",
+      "android_studio_macos_19",
+      "illustrator_windows_19",
+      "illustrator_windows_14",
+      "excel_macos_5",
+      "excel_macos_9",
+      "excel_macos_38"
+    ],
+    "regressed_ids": [
+      "blender_windows_25",
+      "blender_windows_49",
+      "excel_macos_46"
+    ]
+  },
+  "arms": [
+    {
+      "name": "Qwen2.5-VL-3B (Single-Pass)",
+      "repo_id": "Qwen/Qwen2.5-VL-3B-Instruct",
+      "sha": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "space": "resized_px",
+      "n": 70,
+      "counts": {"n": 70, "targets": 60, "absent": 10, "hits": 5, "correct": 14, "located": 34, "false_locations": 1, "abstain": 13, "invalid": 23, "error": 0},
+      "micro_accuracy": 0.2,
+      "macro_accuracy": 0.1354,
+      "target_hit_rate": 0.0833,
+      "false_location_rate": 0.1,
+      "invalid": 23,
+      "error": 0,
+      "latency_p50_ms": 5827.4,
+      "latency_p95_ms": 7004.1,
+      "peak_vram_mb": 9233.4
+    },
+    {
+      "name": "Qwen3-VL-4B (Single-Pass)",
+      "repo_id": "Qwen/Qwen3-VL-4B-Instruct",
+      "sha": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+      "space": "permille",
+      "n": 70,
+      "counts": {"n": 70, "targets": 60, "absent": 10, "hits": 28, "correct": 38, "located": 56, "false_locations": 0, "abstain": 13, "invalid": 1, "error": 0},
+      "micro_accuracy": 0.5429,
+      "macro_accuracy": 0.4344,
+      "target_hit_rate": 0.4667,
+      "false_location_rate": 0.0,
+      "invalid": 1,
+      "error": 0,
+      "latency_p50_ms": 4856.6,
+      "latency_p95_ms": 5765.4,
+      "peak_vram_mb": 10841.2
+    },
+    {
+      "name": "Qwen3-VL-4B + Crop-Zoom (2-Stage)",
+      "repo_id": "Qwen/Qwen3-VL-4B-Instruct",
+      "sha": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+      "space": "permille+crop_zoom",
+      "highlight": true,
+      "n": 70,
+      "counts": {"n": 70, "targets": 60, "absent": 10, "hits": 35, "correct": 45, "located": 55, "false_locations": 0, "abstain": 14, "invalid": 1, "error": 0},
+      "micro_accuracy": 0.6429,
+      "macro_accuracy": 0.4984,
+      "target_hit_rate": 0.5833,
+      "false_location_rate": 0.0,
+      "invalid": 1,
+      "error": 0,
+      "latency_p50_ms": 5870.2,
+      "latency_p95_ms": 7213.0,
+      "peak_vram_mb": 10841.2
+    }
+  ],
+  "replays": [
+    {"id": "autocad_windows_29", "group": "CAD/autocad/text", "orig_size": [3840, 1080], "instruction": "Edit Block", "target": [238.0, 95.0, 323.0, 118.0], "coarse_point": [384, 140], "crop_window": [0, 0, 1344, 640], "zoom_point": [251, 115], "coarse_status": "located", "zoom_status": "located", "coarse_hit": false, "zoom_hit": true},
+    {"id": "autocad_windows_13", "group": "CAD/autocad/text", "orig_size": [3840, 1080], "instruction": "through hole tool", "target": [84.0, 72.0, 123.0, 106.0], "coarse_point": [142, 95], "crop_window": [0, 0, 1344, 640], "zoom_point": [103, 77], "coarse_status": "located", "zoom_status": "located", "coarse_hit": false, "zoom_hit": true},
+    {"id": "autocad_windows_27", "group": "CAD/autocad/text", "orig_size": [3840, 1080], "instruction": "Draw a line", "target": [43.0, 72.0, 82.0, 134.0], "coarse_point": [111, 168], "crop_window": [0, 0, 1344, 640], "zoom_point": [54, 75], "coarse_status": "located", "zoom_status": "located", "coarse_hit": false, "zoom_hit": true},
+    {"id": "android_studio_macos_61", "group": "Dev/android_studio/text", "orig_size": [3840, 2160], "instruction": "open notifications panel on the right in android studio", "target": [3105.0, 648.0, 3121.0, 758.0], "coarse_point": [3099, 648], "crop_window": [2427, 270, 3771, 1026], "zoom_point": [3108, 665], "coarse_status": "located", "zoom_status": "located", "coarse_hit": false, "zoom_hit": true},
+    {"id": "android_studio_macos_19", "group": "Dev/android_studio/icon", "orig_size": [3840, 2160], "instruction": "like the video on youtube within the virtual android machine in android studio", "target": [2250.0, 1364.0, 2306.0, 1389.0], "coarse_point": [2335, 1372], "crop_window": [1663, 994, 3007, 1750], "zoom_point": [2261, 1372], "coarse_status": "located", "zoom_status": "located", "coarse_hit": false, "zoom_hit": true},
+    {"id": "illustrator_windows_19", "group": "Creative/illustrator/text", "orig_size": [5120, 1440], "instruction": "check out the properties panel of the selected text", "target": [4826.0, 637.0, 4884.0, 658.0], "coarse_point": [4905, 648], "crop_window": [3328, 328, 5120, 968], "zoom_point": [4851, 648], "coarse_status": "located", "zoom_status": "located", "coarse_hit": false, "zoom_hit": true},
+    {"id": "illustrator_windows_14", "group": "Creative/illustrator/icon", "orig_size": [5120, 1440], "instruction": "More options for rectangle transform", "target": [5032.0, 760.0, 5070.0, 776.0], "coarse_point": [5038, 711], "crop_window": [3328, 391, 5120, 1031], "zoom_point": [5050, 765], "coarse_status": "located", "zoom_status": "located", "coarse_hit": false, "zoom_hit": true},
+    {"id": "excel_macos_5", "group": "Office/excel/text", "orig_size": [3456, 2234], "instruction": "open the sort dialog", "target": [860.0, 135.0, 900.0, 191.0], "coarse_point": [854, 156], "crop_window": [249, 0, 1459, 782], "zoom_point": [878, 156], "coarse_status": "located", "zoom_status": "located", "coarse_hit": false, "zoom_hit": true},
+    {"id": "excel_macos_9", "group": "Office/excel/text", "orig_size": [3456, 2234], "instruction": "continue moving the mouse to include the H column", "target": [747.0, 271.0, 843.0, 297.0], "coarse_point": [767, 299], "crop_window": [162, 0, 1372, 782], "zoom_point": [797, 296], "coarse_status": "located", "zoom_status": "located", "coarse_hit": false, "zoom_hit": true},
+    {"id": "excel_macos_38", "group": "Office/excel/text", "orig_size": [3840, 2160], "instruction": "remove data validation for the selected cells", "target": [1670.0, 816.0, 1741.0, 841.0], "coarse_point": [1701, 864], "crop_window": [1029, 486, 2373, 1242], "zoom_point": [1701, 826], "coarse_status": "located", "zoom_status": "located", "coarse_hit": false, "zoom_hit": true},
+    {"id": "absent_refusal_00", "group": "Refusal/absent_target", "orig_size": [2560, 1440], "instruction": "Click the nonexistent 'Quantum Teleporter' menu item", "target": null, "coarse_point": null, "crop_window": null, "zoom_point": null, "coarse_status": "abstain", "zoom_status": "abstain", "coarse_hit": true, "zoom_hit": true},
+    {"id": "absent_refusal_01", "group": "Refusal/absent_target", "orig_size": [2560, 1440], "instruction": "Click the 'Deploy to Mars' rocket button", "target": null, "coarse_point": null, "crop_window": null, "zoom_point": null, "coarse_status": "abstain", "zoom_status": "abstain", "coarse_hit": true, "zoom_hit": true},
+    {"id": "absent_refusal_02", "group": "Refusal/absent_target", "orig_size": [2560, 1440], "instruction": "Select the 'Cryptocurrency Mining Wallet' tab", "target": null, "coarse_point": null, "crop_window": null, "zoom_point": null, "coarse_status": "abstain", "zoom_status": "abstain", "coarse_hit": true, "zoom_hit": true}
+  ]
+}
