@@ -1,0 +1,1365 @@
+{
+  "version": "v2_heldout",
+  "measurement_tag": "MEASURED",
+  "dataset_label": "ScreenSpot-Pro Held-Out (n=191) + Synthetic Absent Refusal (n=50)",
+  "dataset_repo": "likaixin/ScreenSpot-Pro",
+  "dataset_sha": "210e78d3844251110bff86c95835ebd37a6930fa",
+  "split_sha256": "d9be18ff43f9485fa3aa53e1894d5f24675d3cba39304c794de933652ac681b2",
+  "excluded_pilot_ids_count": 60,
+  "hardware_label": "NVIDIA L4 (22.0 GB, bfloat16)",
+  "qwen25_legacy_diagnosis": {
+    "subset": "60 real + 20 synthetic absent",
+    "prompt": "legacy_v1",
+    "peak_vram_mb": 7539.0,
+    "latency_p50_ms": 1812.3,
+    "n_real_targets": 60,
+    "n_synthetic_absent": 20,
+    "target_hits": 2,
+    "target_hit_rate": 0.0333,
+    "target_coverage": 0.5167,
+    "selective_accuracy": 0.0645,
+    "synthetic_absent_correct": 18,
+    "synthetic_absent_false_locations": 1,
+    "synthetic_absent_flr": 0.05,
+    "invalid_count": 26,
+    "invalid_rate": 0.325,
+    "mean_pixel_error": 509.2,
+    "failure_taxonomy": {
+      "ok": 20,
+      "missing_target": 5,
+      "parsing_failure": 26,
+      "model_localization_failure": 29
+    },
+    "by_app": {
+      "android_studio": {
+        "hits": 1,
+        "n": 13,
+        "hit_rate": 0.0769
+      },
+      "autocad": {
+        "hits": 0,
+        "n": 22,
+        "hit_rate": 0.0
+      },
+      "blender": {
+        "hits": 1,
+        "n": 25,
+        "hit_rate": 0.04
+      }
+    },
+    "by_area_bucket": {
+      "medium (0.15-0.8%)": {
+        "hits": 1,
+        "n": 3,
+        "hit_rate": 0.3333
+      },
+      "tiny (<0.15%)": {
+        "hits": 1,
+        "n": 57,
+        "hit_rate": 0.0175
+      }
+    },
+    "sample_invalid_outputs": [
+      "```json\n[\n\t{\"x\": 340, 115}\n]\n```",
+      "```json\n[\n\t{\"x\": 128, \"y\": 576}\n]\n```",
+      "```json\n[\n\t{\"x\": 1024, \"y\": 168}\n]\n```",
+      "```json\n[\n\t{\"x\": 2198, \"y\": 187}\n]\n```",
+      "```json\n[\n\t{\"x\": 1024, \"y\": 356}\n]\n```",
+      "```json\n[\n\t{\"x\": 148, \"y\": 205}\n]\n```"
+    ]
+  },
+  "uitars_status": "MEASURED",
+  "paired_fixed_zoom_vs_single_targets": {
+    "n_cases": 191,
+    "n_screenshots": 191,
+    "delta_b_minus_a": 0.0419,
+    "ci_low": -0.0052,
+    "ci_high": 0.089,
+    "improved_count": 15,
+    "regressed_count": 7,
+    "improved_ids": [
+      "blender_windows_39",
+      "blender_windows_48",
+      "blender_windows_51",
+      "autocad_windows_30",
+      "autocad_windows_23",
+      "android_studio_macos_56",
+      "android_studio_macos_4",
+      "excel_macos_51",
+      "photoshop_windows_9",
+      "photoshop_windows_26",
+      "photoshop_windows_13",
+      "vscode_macos_27",
+      "vscode_macos_23",
+      "premiere_windows_38",
+      "premiere_windows_25"
+    ],
+    "regressed_ids": [
+      "blender_windows_62",
+      "autocad_windows_2",
+      "autocad_windows_11",
+      "excel_macos_63",
+      "photoshop_windows_31",
+      "photoshop_windows_5",
+      "premiere_windows_23"
+    ]
+  },
+  "paired_adaptive_zoom_vs_single_targets": {
+    "n_cases": 191,
+    "n_screenshots": 191,
+    "delta_b_minus_a": 0.0524,
+    "ci_low": 0.0,
+    "ci_high": 0.1047,
+    "improved_count": 19,
+    "regressed_count": 9,
+    "improved_ids": [
+      "blender_windows_39",
+      "blender_windows_48",
+      "blender_windows_51",
+      "autocad_windows_10",
+      "autocad_windows_30",
+      "autocad_windows_23",
+      "android_studio_macos_56",
+      "android_studio_macos_4",
+      "android_studio_macos_2",
+      "illustrator_windows_5",
+      "excel_macos_51",
+      "excel_macos_1",
+      "photoshop_windows_9",
+      "photoshop_windows_26",
+      "photoshop_windows_13",
+      "vscode_macos_27",
+      "vscode_macos_23",
+      "premiere_windows_38",
+      "premiere_windows_25"
+    ],
+    "regressed_ids": [
+      "blender_windows_62",
+      "autocad_windows_5",
+      "autocad_windows_11",
+      "android_studio_macos_44",
+      "excel_macos_63",
+      "excel_macos_29",
+      "photoshop_windows_31",
+      "photoshop_windows_5",
+      "premiere_windows_23"
+    ]
+  },
+  "paired_adaptive_vs_fixed_targets": {
+    "n_cases": 191,
+    "n_screenshots": 191,
+    "delta_b_minus_a": 0.0105,
+    "ci_low": -0.0157,
+    "ci_high": 0.0419,
+    "improved_count": 5,
+    "regressed_count": 3,
+    "improved_ids": [
+      "autocad_windows_2",
+      "autocad_windows_10",
+      "android_studio_macos_2",
+      "illustrator_windows_5",
+      "excel_macos_1"
+    ],
+    "regressed_ids": [
+      "autocad_windows_5",
+      "android_studio_macos_44",
+      "excel_macos_29"
+    ]
+  },
+  "arms": [
+    {
+      "name": "Qwen2.5-VL-3B (Calibrated Single-Pass)",
+      "repo_id": "Qwen/Qwen2.5-VL-3B-Instruct",
+      "sha": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "space": "resized_px",
+      "calls_per_task": 1.0,
+      "peak_vram_mb": 7539.6,
+      "latency_p50_ms": 1260.6,
+      "latency_p95_ms": 1856.7,
+      "n_real_targets": 191,
+      "n_synthetic_absent": 50,
+      "target_hits": 2,
+      "target_hit_rate": 0.0105,
+      "target_coverage": 0.2251,
+      "selective_accuracy": 0.0465,
+      "synthetic_absent_correct": 50,
+      "synthetic_absent_false_locations": 0,
+      "synthetic_absent_flr": 0.0,
+      "invalid_count": 65,
+      "invalid_rate": 0.2697,
+      "mean_pixel_error": 767.1,
+      "failure_taxonomy": {
+        "parsing_failure": 64,
+        "missing_target": 83,
+        "model_localization_failure": 41,
+        "ok": 52,
+        "coordinate_conversion_failure": 1
+      },
+      "by_app": {
+        "android_studio": {
+          "hits": 0,
+          "n": 25,
+          "hit_rate": 0.0
+        },
+        "autocad": {
+          "hits": 0,
+          "n": 22,
+          "hit_rate": 0.0
+        },
+        "blender": {
+          "hits": 0,
+          "n": 25,
+          "hit_rate": 0.0
+        },
+        "excel": {
+          "hits": 1,
+          "n": 25,
+          "hit_rate": 0.04
+        },
+        "illustrator": {
+          "hits": 0,
+          "n": 19,
+          "hit_rate": 0.0
+        },
+        "photoshop": {
+          "hits": 0,
+          "n": 25,
+          "hit_rate": 0.0
+        },
+        "premiere": {
+          "hits": 0,
+          "n": 25,
+          "hit_rate": 0.0
+        },
+        "vscode": {
+          "hits": 1,
+          "n": 25,
+          "hit_rate": 0.04
+        }
+      },
+      "by_area_bucket": {
+        "large (>0.8%)": {
+          "hits": 0,
+          "n": 1,
+          "hit_rate": 0.0
+        },
+        "medium (0.15-0.8%)": {
+          "hits": 0,
+          "n": 11,
+          "hit_rate": 0.0
+        },
+        "tiny (<0.15%)": {
+          "hits": 2,
+          "n": 179,
+          "hit_rate": 0.0112
+        }
+      }
+    },
+    {
+      "name": "Qwen3-VL-4B (Single-Pass)",
+      "repo_id": "Qwen/Qwen3-VL-4B-Instruct",
+      "sha": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+      "space": "permille",
+      "calls_per_task": 1.0,
+      "peak_vram_mb": 10839.1,
+      "latency_p50_ms": 2844.1,
+      "latency_p95_ms": 5823.4,
+      "n_real_targets": 191,
+      "n_synthetic_absent": 50,
+      "target_hits": 92,
+      "target_hit_rate": 0.4817,
+      "target_coverage": 0.9529,
+      "selective_accuracy": 0.5055,
+      "synthetic_absent_correct": 49,
+      "synthetic_absent_false_locations": 1,
+      "synthetic_absent_flr": 0.02,
+      "invalid_count": 4,
+      "invalid_rate": 0.0166,
+      "mean_pixel_error": 271.4,
+      "failure_taxonomy": {
+        "ok": 141,
+        "model_localization_failure": 90,
+        "parsing_failure": 4,
+        "missing_target": 6
+      },
+      "by_app": {
+        "android_studio": {
+          "hits": 13,
+          "n": 25,
+          "hit_rate": 0.52
+        },
+        "autocad": {
+          "hits": 5,
+          "n": 22,
+          "hit_rate": 0.2273
+        },
+        "blender": {
+          "hits": 12,
+          "n": 25,
+          "hit_rate": 0.48
+        },
+        "excel": {
+          "hits": 18,
+          "n": 25,
+          "hit_rate": 0.72
+        },
+        "illustrator": {
+          "hits": 7,
+          "n": 19,
+          "hit_rate": 0.3684
+        },
+        "photoshop": {
+          "hits": 12,
+          "n": 25,
+          "hit_rate": 0.48
+        },
+        "premiere": {
+          "hits": 12,
+          "n": 25,
+          "hit_rate": 0.48
+        },
+        "vscode": {
+          "hits": 13,
+          "n": 25,
+          "hit_rate": 0.52
+        }
+      },
+      "by_area_bucket": {
+        "large (>0.8%)": {
+          "hits": 0,
+          "n": 1,
+          "hit_rate": 0.0
+        },
+        "medium (0.15-0.8%)": {
+          "hits": 7,
+          "n": 11,
+          "hit_rate": 0.6364
+        },
+        "tiny (<0.15%)": {
+          "hits": 85,
+          "n": 179,
+          "hit_rate": 0.4749
+        }
+      }
+    },
+    {
+      "name": "Qwen3-VL-4B + Fixed Crop-Zoom (0.35)",
+      "repo_id": "Qwen/Qwen3-VL-4B-Instruct",
+      "sha": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+      "space": "permille+crop_zoom",
+      "calls_per_task": 1.76,
+      "peak_vram_mb": 8820.0,
+      "latency_p50_ms": 4126.3,
+      "latency_p95_ms": 7237.9,
+      "n_real_targets": 191,
+      "n_synthetic_absent": 50,
+      "target_hits": 100,
+      "target_hit_rate": 0.5236,
+      "target_coverage": 0.9372,
+      "selective_accuracy": 0.5587,
+      "synthetic_absent_correct": 49,
+      "synthetic_absent_false_locations": 1,
+      "synthetic_absent_flr": 0.02,
+      "invalid_count": 4,
+      "invalid_rate": 0.0166,
+      "mean_pixel_error": 248.6,
+      "failure_taxonomy": {
+        "ok": 149,
+        "model_localization_failure": 78,
+        "parsing_failure": 4,
+        "missing_target": 9,
+        "coordinate_conversion_failure": 1
+      },
+      "by_app": {
+        "android_studio": {
+          "hits": 15,
+          "n": 25,
+          "hit_rate": 0.6
+        },
+        "autocad": {
+          "hits": 5,
+          "n": 22,
+          "hit_rate": 0.2273
+        },
+        "blender": {
+          "hits": 14,
+          "n": 25,
+          "hit_rate": 0.56
+        },
+        "excel": {
+          "hits": 18,
+          "n": 25,
+          "hit_rate": 0.72
+        },
+        "illustrator": {
+          "hits": 7,
+          "n": 19,
+          "hit_rate": 0.3684
+        },
+        "photoshop": {
+          "hits": 13,
+          "n": 25,
+          "hit_rate": 0.52
+        },
+        "premiere": {
+          "hits": 13,
+          "n": 25,
+          "hit_rate": 0.52
+        },
+        "vscode": {
+          "hits": 15,
+          "n": 25,
+          "hit_rate": 0.6
+        }
+      },
+      "by_area_bucket": {
+        "large (>0.8%)": {
+          "hits": 0,
+          "n": 1,
+          "hit_rate": 0.0
+        },
+        "medium (0.15-0.8%)": {
+          "hits": 8,
+          "n": 11,
+          "hit_rate": 0.7273
+        },
+        "tiny (<0.15%)": {
+          "hits": 92,
+          "n": 179,
+          "hit_rate": 0.514
+        }
+      }
+    },
+    {
+      "name": "Qwen3-VL-4B + Adaptive Crop-Zoom (0.25/0.35)",
+      "repo_id": "Qwen/Qwen3-VL-4B-Instruct",
+      "sha": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+      "space": "permille+adaptive_zoom",
+      "highlight": true,
+      "calls_per_task": 1.76,
+      "peak_vram_mb": 8746.2,
+      "latency_p50_ms": 4111.1,
+      "latency_p95_ms": 7094.2,
+      "n_real_targets": 191,
+      "n_synthetic_absent": 50,
+      "target_hits": 102,
+      "target_hit_rate": 0.534,
+      "target_coverage": 0.9319,
+      "selective_accuracy": 0.573,
+      "synthetic_absent_correct": 49,
+      "synthetic_absent_false_locations": 1,
+      "synthetic_absent_flr": 0.02,
+      "invalid_count": 4,
+      "invalid_rate": 0.0166,
+      "mean_pixel_error": 245.1,
+      "failure_taxonomy": {
+        "ok": 151,
+        "model_localization_failure": 74,
+        "parsing_failure": 4,
+        "coordinate_conversion_failure": 2,
+        "missing_target": 10
+      },
+      "by_app": {
+        "android_studio": {
+          "hits": 15,
+          "n": 25,
+          "hit_rate": 0.6
+        },
+        "autocad": {
+          "hits": 6,
+          "n": 22,
+          "hit_rate": 0.2727
+        },
+        "blender": {
+          "hits": 14,
+          "n": 25,
+          "hit_rate": 0.56
+        },
+        "excel": {
+          "hits": 18,
+          "n": 25,
+          "hit_rate": 0.72
+        },
+        "illustrator": {
+          "hits": 8,
+          "n": 19,
+          "hit_rate": 0.4211
+        },
+        "photoshop": {
+          "hits": 13,
+          "n": 25,
+          "hit_rate": 0.52
+        },
+        "premiere": {
+          "hits": 13,
+          "n": 25,
+          "hit_rate": 0.52
+        },
+        "vscode": {
+          "hits": 15,
+          "n": 25,
+          "hit_rate": 0.6
+        }
+      },
+      "by_area_bucket": {
+        "large (>0.8%)": {
+          "hits": 0,
+          "n": 1,
+          "hit_rate": 0.0
+        },
+        "medium (0.15-0.8%)": {
+          "hits": 8,
+          "n": 11,
+          "hit_rate": 0.7273
+        },
+        "tiny (<0.15%)": {
+          "hits": 94,
+          "n": 179,
+          "hit_rate": 0.5251
+        }
+      }
+    },
+    {
+      "name": "UI-TARS-1.5-7B (Calibrated Single-Pass)",
+      "repo_id": "ByteDance-Seed/UI-TARS-1.5-7B",
+      "sha": "683d002dd99d8f95104d31e70391a39348857f4e",
+      "space": "resized_px",
+      "calls_per_task": 1.0,
+      "peak_vram_mb": 16293.8,
+      "latency_p50_ms": 2197.3,
+      "latency_p95_ms": 2356.9,
+      "n_real_targets": 191,
+      "n_synthetic_absent": 50,
+      "target_hits": 26,
+      "target_hit_rate": 0.1361,
+      "target_coverage": 0.8115,
+      "selective_accuracy": 0.1677,
+      "synthetic_absent_correct": 21,
+      "synthetic_absent_false_locations": 21,
+      "synthetic_absent_flr": 0.42,
+      "invalid_count": 43,
+      "invalid_rate": 0.1784,
+      "mean_pixel_error": 500.0,
+      "failure_taxonomy": {
+        "ok": 47,
+        "model_localization_failure": 123,
+        "parsing_failure": 43,
+        "coordinate_conversion_failure": 6,
+        "missing_target": 22
+      },
+      "by_app": {
+        "android_studio": {
+          "hits": 3,
+          "n": 25,
+          "hit_rate": 0.12
+        },
+        "autocad": {
+          "hits": 0,
+          "n": 22,
+          "hit_rate": 0.0
+        },
+        "blender": {
+          "hits": 10,
+          "n": 25,
+          "hit_rate": 0.4
+        },
+        "excel": {
+          "hits": 1,
+          "n": 25,
+          "hit_rate": 0.04
+        },
+        "illustrator": {
+          "hits": 3,
+          "n": 19,
+          "hit_rate": 0.1579
+        },
+        "photoshop": {
+          "hits": 4,
+          "n": 25,
+          "hit_rate": 0.16
+        },
+        "premiere": {
+          "hits": 3,
+          "n": 25,
+          "hit_rate": 0.12
+        },
+        "vscode": {
+          "hits": 2,
+          "n": 25,
+          "hit_rate": 0.08
+        }
+      },
+      "by_area_bucket": {
+        "large (>0.8%)": {
+          "hits": 0,
+          "n": 1,
+          "hit_rate": 0.0
+        },
+        "medium (0.15-0.8%)": {
+          "hits": 7,
+          "n": 11,
+          "hit_rate": 0.6364
+        },
+        "tiny (<0.15%)": {
+          "hits": 19,
+          "n": 179,
+          "hit_rate": 0.1061
+        }
+      }
+    }
+  ],
+  "replays": [
+    {
+      "id": "blender_windows_39",
+      "group": "Creative/blender/icon",
+      "app": "blender",
+      "orig_size": [
+        2560,
+        1440
+      ],
+      "instruction": "Hide the icing layer.",
+      "target": [
+        2511.0,
+        158.0,
+        2527.0,
+        173.0
+      ],
+      "coarse_point": [
+        2519,
+        144
+      ],
+      "crop_window": [
+        1664,
+        0,
+        2560,
+        640
+      ],
+      "zoom_point": [
+        2515,
+        164
+      ],
+      "coarse_status": "located",
+      "zoom_status": "located",
+      "coarse_hit": false,
+      "zoom_hit": true
+    },
+    {
+      "id": "blender_windows_48",
+      "group": "Creative/blender/text",
+      "app": "blender",
+      "orig_size": [
+        2560,
+        1440
+      ],
+      "instruction": "expand the subsurface panel",
+      "target": [
+        1905.0,
+        946.0,
+        1920.0,
+        963.0
+      ],
+      "coarse_point": [
+        1902,
+        952
+      ],
+      "crop_window": [
+        1454,
+        632,
+        2350,
+        1272
+      ],
+      "zoom_point": [
+        1911,
+        952
+      ],
+      "coarse_status": "located",
+      "zoom_status": "located",
+      "coarse_hit": false,
+      "zoom_hit": true
+    },
+    {
+      "id": "blender_windows_51",
+      "group": "Creative/blender/text",
+      "app": "blender",
+      "orig_size": [
+        2560,
+        1440
+      ],
+      "instruction": "expand the icing layer",
+      "target": [
+        2162.0,
+        159.0,
+        2171.0,
+        173.0
+      ],
+      "coarse_point": [
+        2161,
+        164
+      ],
+      "crop_window": [
+        1664,
+        0,
+        2560,
+        640
+      ],
+      "zoom_point": [
+        2163,
+        164
+      ],
+      "coarse_status": "located",
+      "zoom_status": "located",
+      "coarse_hit": false,
+      "zoom_hit": true
+    },
+    {
+      "id": "autocad_windows_30",
+      "group": "CAD/autocad/text",
+      "app": "autocad",
+      "orig_size": [
+        3840,
+        1080
+      ],
+      "instruction": "Extract Annotation",
+      "target": [
+        87.0,
+        73.0,
+        149.0,
+        135.0
+      ],
+      "coarse_point": [
+        65,
+        108
+      ],
+      "crop_window": [
+        0,
+        0,
+        1344,
+        640
+      ],
+      "zoom_point": [
+        134,
+        88
+      ],
+      "coarse_status": "located",
+      "zoom_status": "located",
+      "coarse_hit": false,
+      "zoom_hit": true
+    },
+    {
+      "id": "autocad_windows_23",
+      "group": "CAD/autocad/text",
+      "app": "autocad",
+      "orig_size": [
+        3840,
+        1080
+      ],
+      "instruction": "circle center mark",
+      "target": [
+        213.0,
+        175.0,
+        371.0,
+        214.0
+      ],
+      "coarse_point": [
+        300,
+        144
+      ],
+      "crop_window": [
+        0,
+        0,
+        1344,
+        640
+      ],
+      "zoom_point": [
+        278,
+        193
+      ],
+      "coarse_status": "located",
+      "zoom_status": "located",
+      "coarse_hit": false,
+      "zoom_hit": true
+    },
+    {
+      "id": "android_studio_macos_56",
+      "group": "Dev/android_studio/text",
+      "app": "android_studio",
+      "orig_size": [
+        3840,
+        2160
+      ],
+      "instruction": "turn off notification dot of google in android virtual machine in android studio",
+      "target": [
+        2492.0,
+        1494.0,
+        2540.0,
+        1519.0
+      ],
+      "coarse_point": [
+        2396,
+        1506
+      ],
+      "crop_window": [
+        1724,
+        1128,
+        3068,
+        1884
+      ],
+      "zoom_point": [
+        2517,
+        1505
+      ],
+      "coarse_status": "located",
+      "zoom_status": "located",
+      "coarse_hit": false,
+      "zoom_hit": true
+    },
+    {
+      "id": "android_studio_macos_4",
+      "group": "Dev/android_studio/icon",
+      "app": "android_studio",
+      "orig_size": [
+        3840,
+        2160
+      ],
+      "instruction": "filter TODO item in android studio",
+      "target": [
+        409.0,
+        1350.0,
+        431.0,
+        1374.0
+      ],
+      "coarse_point": [
+        419,
+        1339
+      ],
+      "crop_window": [
+        0,
+        961,
+        1344,
+        1717
+      ],
+      "zoom_point": [
+        417,
+        1358
+      ],
+      "coarse_status": "located",
+      "zoom_status": "located",
+      "coarse_hit": false,
+      "zoom_hit": true
+    },
+    {
+      "id": "excel_macos_51",
+      "group": "Office/excel/text",
+      "app": "excel",
+      "orig_size": [
+        3840,
+        2160
+      ],
+      "instruction": "ignore data validation error of the selected cells",
+      "target": [
+        1453.0,
+        367.0,
+        1655.0,
+        393.0
+      ],
+      "coarse_point": [
+        1536,
+        339
+      ],
+      "crop_window": [
+        864,
+        0,
+        2208,
+        756
+      ],
+      "zoom_point": [
+        1521,
+        378
+      ],
+      "coarse_status": "located",
+      "zoom_status": "located",
+      "coarse_hit": false,
+      "zoom_hit": true
+    },
+    {
+      "id": "photoshop_windows_9",
+      "group": "Creative/photoshop/text",
+      "app": "photoshop",
+      "orig_size": [
+        2560,
+        1440
+      ],
+      "instruction": "open the file menu",
+      "target": [
+        32.0,
+        5.0,
+        56.0,
+        20.0
+      ],
+      "coarse_point": [
+        15,
+        10
+      ],
+      "crop_window": [
+        0,
+        0,
+        896,
+        640
+      ],
+      "zoom_point": [
+        39,
+        8
+      ],
+      "coarse_status": "located",
+      "zoom_status": "located",
+      "coarse_hit": false,
+      "zoom_hit": true
+    },
+    {
+      "id": "photoshop_windows_26",
+      "group": "Creative/photoshop/icon",
+      "app": "photoshop",
+      "orig_size": [
+        2560,
+        1440
+      ],
+      "instruction": "select cropping tool",
+      "target": [
+        5.0,
+        195.0,
+        36.0,
+        218.0
+      ],
+      "coarse_point": [
+        18,
+        380
+      ],
+      "crop_window": [
+        0,
+        60,
+        896,
+        700
+      ],
+      "zoom_point": [
+        17,
+        206
+      ],
+      "coarse_status": "located",
+      "zoom_status": "located",
+      "coarse_hit": false,
+      "zoom_hit": true
+    },
+    {
+      "id": "blender_windows_62",
+      "group": "Creative/blender/text",
+      "app": "blender",
+      "orig_size": [
+        2560,
+        1440
+      ],
+      "instruction": "Delete the geometry node",
+      "target": [
+        1124.0,
+        669.0,
+        1141.0,
+        686.0
+      ],
+      "coarse_point": [
+        1132,
+        674
+      ],
+      "crop_window": [
+        684,
+        354,
+        1580,
+        994
+      ],
+      "zoom_point": [
+        1118,
+        675
+      ],
+      "coarse_status": "located",
+      "zoom_status": "located",
+      "coarse_hit": true,
+      "zoom_hit": false
+    },
+    {
+      "id": "autocad_windows_2",
+      "group": "CAD/autocad/text",
+      "app": "autocad",
+      "orig_size": [
+        3840,
+        1080
+      ],
+      "instruction": "Stretch",
+      "target": [
+        0.0,
+        115.0,
+        62.0,
+        144.0
+      ],
+      "coarse_point": [
+        38,
+        126
+      ],
+      "crop_window": [
+        0,
+        0,
+        1344,
+        640
+      ],
+      "zoom_point": [
+        16,
+        100
+      ],
+      "coarse_status": "located",
+      "zoom_status": "located",
+      "coarse_hit": true,
+      "zoom_hit": false
+    },
+    {
+      "id": "autocad_windows_11",
+      "group": "CAD/autocad/text",
+      "app": "autocad",
+      "orig_size": [
+        3840,
+        1080
+      ],
+      "instruction": "Welding Markup",
+      "target": [
+        222.0,
+        73.0,
+        282.0,
+        139.0
+      ],
+      "coarse_point": [
+        250,
+        126
+      ],
+      "crop_window": [
+        0,
+        0,
+        1344,
+        640
+      ],
+      "zoom_point": [
+        325,
+        91
+      ],
+      "coarse_status": "located",
+      "zoom_status": "located",
+      "coarse_hit": true,
+      "zoom_hit": false
+    },
+    {
+      "id": "excel_macos_63",
+      "group": "Office/excel/icon",
+      "app": "excel",
+      "orig_size": [
+        3456,
+        2234
+      ],
+      "instruction": "align text to the center horizontally",
+      "target": [
+        470.0,
+        173.0,
+        492.0,
+        198.0
+      ],
+      "coarse_point": [
+        484,
+        174
+      ],
+      "crop_window": [
+        0,
+        0,
+        1210,
+        782
+      ],
+      "zoom_point": [
+        547,
+        183
+      ],
+      "coarse_status": "located",
+      "zoom_status": "located",
+      "coarse_hit": true,
+      "zoom_hit": false
+    },
+    {
+      "id": "photoshop_windows_31",
+      "group": "Creative/photoshop/icon",
+      "app": "photoshop",
+      "orig_size": [
+        2560,
+        1440
+      ],
+      "instruction": "open the list of opacity for the new layer",
+      "target": [
+        1358.0,
+        510.0,
+        1374.0,
+        527.0
+      ],
+      "coarse_point": [
+        1362,
+        513
+      ],
+      "crop_window": [
+        914,
+        193,
+        1810,
+        833
+      ],
+      "zoom_point": [
+        1348,
+        513
+      ],
+      "coarse_status": "located",
+      "zoom_status": "located",
+      "coarse_hit": true,
+      "zoom_hit": false
+    },
+    {
+      "id": "photoshop_windows_5",
+      "group": "Creative/photoshop/text",
+      "app": "photoshop",
+      "orig_size": [
+        2560,
+        1440
+      ],
+      "instruction": "adjust the R value",
+      "target": [
+        1360.0,
+        583.0,
+        1393.0,
+        606.0
+      ],
+      "coarse_point": [
+        1367,
+        593
+      ],
+      "crop_window": [
+        919,
+        273,
+        1815,
+        913
+      ],
+      "zoom_point": [
+        1354,
+        592
+      ],
+      "coarse_status": "located",
+      "zoom_status": "located",
+      "coarse_hit": true,
+      "zoom_hit": false
+    },
+    {
+      "id": "syn_absent_000",
+      "group": "Synthetic/absent_target",
+      "app": "blender",
+      "orig_size": [
+        2560,
+        1440
+      ],
+      "instruction": "Click the nonexistent 'Quantum Teleporter' menu item",
+      "target": null,
+      "coarse_point": null,
+      "crop_window": null,
+      "zoom_point": null,
+      "coarse_status": "abstain",
+      "zoom_status": "abstain",
+      "coarse_hit": true,
+      "zoom_hit": true
+    },
+    {
+      "id": "syn_absent_001",
+      "group": "Synthetic/absent_target",
+      "app": "blender",
+      "orig_size": [
+        2560,
+        1440
+      ],
+      "instruction": "Click the 'Deploy to Mars' rocket button",
+      "target": null,
+      "coarse_point": null,
+      "crop_window": null,
+      "zoom_point": null,
+      "coarse_status": "abstain",
+      "zoom_status": "abstain",
+      "coarse_hit": true,
+      "zoom_hit": true
+    },
+    {
+      "id": "syn_absent_002",
+      "group": "Synthetic/absent_target",
+      "app": "blender",
+      "orig_size": [
+        2560,
+        1440
+      ],
+      "instruction": "Select the 'Cryptocurrency Mining Wallet' tab",
+      "target": null,
+      "coarse_point": null,
+      "crop_window": null,
+      "zoom_point": null,
+      "coarse_status": "abstain",
+      "zoom_status": "abstain",
+      "coarse_hit": true,
+      "zoom_hit": true
+    },
+    {
+      "id": "syn_absent_003",
+      "group": "Synthetic/absent_target",
+      "app": "blender",
+      "orig_size": [
+        2560,
+        1440
+      ],
+      "instruction": "Click the 'Order Pizza Express' toolbar icon",
+      "target": null,
+      "coarse_point": null,
+      "crop_window": null,
+      "zoom_point": null,
+      "coarse_status": "abstain",
+      "zoom_status": "abstain",
+      "coarse_hit": true,
+      "zoom_hit": true
+    },
+    {
+      "id": "blender_windows_1",
+      "group": "Creative/blender/text",
+      "app": "blender",
+      "orig_size": [
+        2560,
+        1440
+      ],
+      "instruction": "Construct a UV sphere mesh.",
+      "target": [
+        417.0,
+        132.0,
+        576.0,
+        152.0
+      ],
+      "coarse_point": [
+        594,
+        179
+      ],
+      "crop_window": [
+        146,
+        0,
+        1042,
+        640
+      ],
+      "zoom_point": [
+        583,
+        184
+      ],
+      "coarse_status": "located",
+      "zoom_status": "located",
+      "coarse_hit": false,
+      "zoom_hit": false
+    },
+    {
+      "id": "blender_windows_35",
+      "group": "Creative/blender/text",
+      "app": "blender",
+      "orig_size": [
+        2560,
+        1440
+      ],
+      "instruction": "Conect the Group Input Offset to the Set Position Node Offset.",
+      "target": [
+        977.0,
+        1031.0,
+        1051.0,
+        1060.0
+      ],
+      "coarse_point": [
+        819,
+        922
+      ],
+      "crop_window": [
+        371,
+        602,
+        1267,
+        1242
+      ],
+      "zoom_point": [
+        819,
+        922
+      ],
+      "coarse_status": "located",
+      "zoom_status": "located",
+      "coarse_hit": false,
+      "zoom_hit": false
+    },
+    {
+      "id": "blender_windows_63",
+      "group": "Creative/blender/text",
+      "app": "blender",
+      "orig_size": [
+        2560,
+        1440
+      ],
+      "instruction": "Mask a specific area for any operations.",
+      "target": [
+        7.0,
+        902.0,
+        44.0,
+        932.0
+      ],
+      "coarse_point": [
+        269,
+        55
+      ],
+      "crop_window": [
+        0,
+        0,
+        896,
+        640
+      ],
+      "zoom_point": [
+        266,
+        56
+      ],
+      "coarse_status": "located",
+      "zoom_status": "located",
+      "coarse_hit": false,
+      "zoom_hit": false
+    },
+    {
+      "id": "blender_windows_3",
+      "group": "Creative/blender/text",
+      "app": "blender",
+      "orig_size": [
+        2560,
+        1440
+      ],
+      "instruction": "Generate a reference to geometry at each of the input points, without duplicating its underlying data.",
+      "target": [
+        1337.0,
+        867.0,
+        1512.0,
+        891.0
+      ],
+      "coarse_point": [
+        1633,
+        913
+      ],
+      "crop_window": [
+        1185,
+        593,
+        2081,
+        1233
+      ],
+      "zoom_point": [
+        1621,
+        917
+      ],
+      "coarse_status": "located",
+      "zoom_status": "located",
+      "coarse_hit": false,
+      "zoom_hit": false
+    }
+  ]
+}

@@ -1,25 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 320" width="920" height="320" role="img" aria-label="ZoomGround-Guard Pilot Benchmark Results">
-  <rect width="920" height="320" rx="12" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
-  <text x="26" y="34" fill="#f8fafc" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="16" font-weight="700">ZoomGround-Guard · Pilot Evaluation (60 ScreenSpot-Pro Targets + 10 Synthetic Absent)</text>
-  <text x="26" y="54" fill="#94a3b8" font-family="sans-serif" font-size="11.5">NVIDIA L4 (22.0 GB, BF16) · Target Hit Rate &amp; Synthetic Absent FLR reported with explicit denominators</text>
-  <text x="26" y="107" fill="#f8fafc" font-family="sans-serif" font-size="12" font-weight="500">Qwen2.5-VL-3B (Single-Pass)</text>
-  <text x="26" y="124" fill="#94a3b8" font-family="monospace" font-size="10">absent FLR=1/10 · invalid=23/70 · VRAM=9.02 GB</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" role="img" aria-label="ZoomGround-Guard v2 Benchmark Results">
+  <rect width="920" height="380" rx="12" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="26" y="34" fill="#f8fafc" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="16" font-weight="700">ZoomGround-Guard v2 · ScreenSpot-Pro Held-Out (n=191) + Synthetic Absent Refusal (n=50)</text>
+  <text x="26" y="54" fill="#94a3b8" font-family="sans-serif" font-size="11.5">NVIDIA L4 (22.0 GB, bfloat16) · Excludes all 60 historical pilot IDs · Official targets &amp; synthetic absent reported separately</text>
+  <text x="26" y="107" fill="#f8fafc" font-family="sans-serif" font-size="12" font-weight="500">Qwen2.5-VL-3B (Calibrated Single-Pass)</text>
+  <text x="26" y="123" fill="#94a3b8" font-family="monospace" font-size="10">absent FLR=0/50 · invalid=27.0% · VRAM=7.36 GB</text>
   <rect x="300" y="96" width="340" height="20" rx="4" fill="#1e293b"/>
-  <rect x="300" y="96" width="28.3" height="20" rx="4" fill="#475569"/>
-  <text x="650" y="111" fill="#f8fafc" font-family="monospace" font-size="12" font-weight="700">8.3% (5/60)</text>
-  <text x="782" y="111" fill="#94a3b8" font-family="monospace" font-size="10.5">P50 5827ms</text>
-  <text x="26" y="169" fill="#f8fafc" font-family="sans-serif" font-size="12" font-weight="500">Qwen3-VL-4B (Single-Pass)</text>
-  <text x="26" y="186" fill="#94a3b8" font-family="monospace" font-size="10">absent FLR=0/10 · invalid=1/70 · VRAM=10.59 GB</text>
-  <rect x="300" y="158" width="340" height="20" rx="4" fill="#1e293b"/>
-  <rect x="300" y="158" width="158.7" height="20" rx="4" fill="#475569"/>
-  <text x="650" y="173" fill="#f8fafc" font-family="monospace" font-size="12" font-weight="700">46.7% (28/60)</text>
-  <text x="782" y="173" fill="#94a3b8" font-family="monospace" font-size="10.5">P50 4857ms</text>
-  <text x="26" y="231" fill="#f8fafc" font-family="sans-serif" font-size="12" font-weight="700">Qwen3-VL-4B + Crop-Zoom (2-Stage)</text>
-  <text x="26" y="248" fill="#94a3b8" font-family="monospace" font-size="10">absent FLR=0/10 · invalid=1/70 · VRAM=10.59 GB</text>
-  <rect x="300" y="220" width="340" height="20" rx="4" fill="#1e293b"/>
-  <rect x="300" y="220" width="198.3" height="20" rx="4" fill="#38bdf8"/>
-  <text x="650" y="235" fill="#38bdf8" font-family="monospace" font-size="12" font-weight="700">58.3% (35/60)</text>
-  <text x="782" y="235" fill="#94a3b8" font-family="monospace" font-size="10.5">P50 5870ms</text>
-  <text x="26" y="288" fill="#cbd5e1" font-family="sans-serif" font-size="11">Paired target delta (Crop-Zoom vs Single-Pass): +11.7 pp (95% CI [0.0, 23.3] pp; +10 rescued, -3 regressed)</text>
-  <text x="26" y="306" fill="#64748b" font-family="monospace" font-size="10">Generated deterministically from results/benchmark_summary.json (PILOT, MEASURED on L4)</text>
+  <rect x="300" y="96" width="6.0" height="20" rx="4" fill="#475569"/>
+  <text x="650" y="111" fill="#f8fafc" font-family="monospace" font-size="12" font-weight="700">1.1% (2/191)</text>
+  <text x="782" y="111" fill="#94a3b8" font-family="monospace" font-size="10.5">P50 1261ms</text>
+  <text x="26" y="161" fill="#f8fafc" font-family="sans-serif" font-size="12" font-weight="500">Qwen3-VL-4B (Single-Pass)</text>
+  <text x="26" y="177" fill="#94a3b8" font-family="monospace" font-size="10">absent FLR=1/50 · invalid=1.7% · VRAM=10.59 GB</text>
+  <rect x="300" y="150" width="340" height="20" rx="4" fill="#1e293b"/>
+  <rect x="300" y="150" width="163.8" height="20" rx="4" fill="#475569"/>
+  <text x="650" y="165" fill="#f8fafc" font-family="monospace" font-size="12" font-weight="700">48.2% (92/191)</text>
+  <text x="782" y="165" fill="#94a3b8" font-family="monospace" font-size="10.5">P50 2844ms</text>
+  <text x="26" y="215" fill="#f8fafc" font-family="sans-serif" font-size="12" font-weight="500">Qwen3-VL-4B + Fixed Crop-Zoom (0.35)</text>
+  <text x="26" y="231" fill="#94a3b8" font-family="monospace" font-size="10">absent FLR=1/50 · invalid=1.7% · VRAM=8.61 GB</text>
+  <rect x="300" y="204" width="340" height="20" rx="4" fill="#1e293b"/>
+  <rect x="300" y="204" width="178.0" height="20" rx="4" fill="#475569"/>
+  <text x="650" y="219" fill="#f8fafc" font-family="monospace" font-size="12" font-weight="700">52.4% (100/191)</text>
+  <text x="782" y="219" fill="#94a3b8" font-family="monospace" font-size="10.5">P50 4126ms</text>
+  <text x="26" y="269" fill="#f8fafc" font-family="sans-serif" font-size="12" font-weight="700">Qwen3-VL-4B + Adaptive Crop-Zoom (0.25/0.35)</text>
+  <text x="26" y="285" fill="#94a3b8" font-family="monospace" font-size="10">absent FLR=1/50 · invalid=1.7% · VRAM=8.54 GB</text>
+  <rect x="300" y="258" width="340" height="20" rx="4" fill="#1e293b"/>
+  <rect x="300" y="258" width="181.6" height="20" rx="4" fill="#38bdf8"/>
+  <text x="650" y="273" fill="#38bdf8" font-family="monospace" font-size="12" font-weight="700">53.4% (102/191)</text>
+  <text x="782" y="273" fill="#94a3b8" font-family="monospace" font-size="10.5">P50 4111ms</text>
+  <text x="26" y="323" fill="#f8fafc" font-family="sans-serif" font-size="12" font-weight="500">UI-TARS-1.5-7B (Calibrated Single-Pass)</text>
+  <text x="26" y="339" fill="#94a3b8" font-family="monospace" font-size="10">absent FLR=21/50 · invalid=17.8% · VRAM=15.91 GB</text>
+  <rect x="300" y="312" width="340" height="20" rx="4" fill="#1e293b"/>
+  <rect x="300" y="312" width="46.3" height="20" rx="4" fill="#475569"/>
+  <text x="650" y="327" fill="#f8fafc" font-family="monospace" font-size="12" font-weight="700">13.6% (26/191)</text>
+  <text x="782" y="327" fill="#94a3b8" font-family="monospace" font-size="10.5">P50 2197ms</text>
+  <text x="26" y="366" fill="#64748b" font-family="monospace" font-size="10">Generated deterministically from results/v2/benchmark_v2_summary.json</text>
 </svg>
