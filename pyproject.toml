@@ -13,5 +13,8 @@ dependencies = []
 [project.optional-dependencies]
 dev = ["pytest>=8.0", "pillow>=10.0"]
 
+[tool.setuptools.packages.find]
+include = ["zoomground*"]
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
