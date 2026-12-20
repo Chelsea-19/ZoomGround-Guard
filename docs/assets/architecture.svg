@@ -1,69 +1,134 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="920" height="340" role="img" aria-label="ZoomGround-Guard System Architecture">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 540" width="1160" height="540" role="img" aria-label="ZoomGround-Guard Architecture">
   <defs>
-    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/>
+    <marker id="zg-arr-navy" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1E3A5F"/>
     </marker>
-    <marker id="arr-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    <marker id="zg-arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B45309"/>
     </marker>
-    <marker id="arr-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fbbf24"/>
+    <marker id="zg-arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F766E"/>
     </marker>
-    <marker id="arr-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34d399"/>
-    </marker>
+    <style>
+      .cad-h { font-family: Cambria, Georgia, serif; fill: #1E3A5F; }
+      .cad-b { font-family: "Trebuchet MS", "Segoe UI", sans-serif; fill: #1E293B; }
+      .cad-m { font-family: "Trebuchet MS", "Segoe UI", sans-serif; fill: #475569; }
+      .mono { font-family: Consolas, "Courier New", monospace; }
+    </style>
   </defs>
-  <rect width="920" height="340" rx="12" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
-  <text x="28" y="34" fill="#f8fafc" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="16" font-weight="700">ZoomGround-Guard · Training-Free 4K GUI Grounding &amp; Refusal Safety Gateway</text>
-  <text x="28" y="54" fill="#94a3b8" font-family="sans-serif" font-size="12">Read-only dry-run contract (zero real device clicks); strict coordinate reprojection without silent edge clamping.</text>
 
-  <!-- Input -->
-  <rect x="26" y="128" width="136" height="78" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1.5"/>
-  <text x="94" y="156" fill="#f8fafc" font-family="sans-serif" font-size="12.5" font-weight="600" text-anchor="middle">2K–5K Screenshot</text>
-  <text x="94" y="175" fill="#94a3b8" font-family="sans-serif" font-size="11" text-anchor="middle">+ UI Instruction</text>
-  <text x="94" y="193" fill="#64748b" font-family="monospace" font-size="10" text-anchor="middle">FrameSpec(W,H,space)</text>
+  <!-- Precision CAD Optical Blueprint Canvas -->
+  <rect x="2" y="2" width="1156" height="536" rx="10" fill="#F4F7FA" stroke="#94A3B8" stroke-width="1.5"/>
+  <!-- Subtle CAD Hairline Grid -->
+  <g stroke="#E2E8F0" stroke-width="0.6">
+    <line x1="2" y1="120" x2="1158" y2="120"/><line x1="2" y1="220" x2="1158" y2="220"/>
+    <line x1="2" y1="320" x2="1158" y2="320"/><line x1="2" y1="420" x2="1158" y2="420"/>
+    <line x1="240" y1="68" x2="240" y2="538"/><line x1="560" y1="68" x2="560" y2="538"/><line x1="880" y1="68" x2="880" y2="538"/>
+  </g>
 
-  <!-- Stage 1 -->
-  <rect x="192" y="116" width="166" height="102" rx="8" fill="#172554" stroke="#38bdf8" stroke-width="1.5"/>
-  <text x="275" y="142" fill="#e0f2fe" font-family="sans-serif" font-size="12.5" font-weight="700" text-anchor="middle">Stage-1 Full Frame</text>
-  <text x="275" y="160" fill="#7dd3fc" font-family="monospace" font-size="10.5" text-anchor="middle">VLM + Strict Parser</text>
-  <text x="275" y="180" fill="#cbd5e1" font-family="sans-serif" font-size="10.5" text-anchor="middle">permille / resized_px</text>
-  <text x="275" y="198" fill="#94a3b8" font-family="sans-serif" font-size="10.5" text-anchor="middle">Anchor Calibration Gate</text>
+  <!-- Header -->
+  <rect x="2" y="2" width="1156" height="64" rx="10" fill="#1E3A5F"/>
+  <rect x="2" y="52" width="1156" height="14" fill="#1E3A5F"/>
+  <text x="26" y="30" font-family="Cambria, Georgia, serif" font-size="20" font-weight="700" fill="#F8FAFC">ZoomGround-Guard: Optical Crop-Zoom &amp; Coordinate Contract Gateway</text>
+  <text x="26" y="50" font-family="'Trebuchet MS', sans-serif" font-size="12" fill="#BFDBFE">Read-only 4K GUI grounding (zero real clicks) with strict FrameSpec validation and adaptive local refinement</text>
 
-  <!-- Safety Branch -->
-  <rect x="388" y="130" width="128" height="74" rx="8" fill="#1e293b" stroke="#fbbf24" stroke-width="1.6"/>
-  <text x="452" y="156" fill="#fef3c7" font-family="sans-serif" font-size="12.5" font-weight="700" text-anchor="middle">Safety Gate</text>
-  <text x="452" y="175" fill="#fde68a" font-family="monospace" font-size="10.5" text-anchor="middle">located vs abstain</text>
-  <text x="452" y="191" fill="#cbd5e1" font-family="monospace" font-size="10" text-anchor="middle">vs invalid (no clamp)</text>
+  <!-- Left: 4K Desktop Wireframe -->
+  <rect x="24" y="88" width="276" height="312" rx="8" fill="#FFFFFF" stroke="#1E3A5F" stroke-width="1.6"/>
+  <text x="38" y="110" class="cad-h" font-size="13" font-weight="700">1. High-Res Desktop Input</text>
+  <text x="38" y="127" class="cad-m" font-size="10.5">2560x1440 to 5120x1440 (8 pro apps)</text>
 
-  <!-- Abstain / Reject -->
-  <rect x="556" y="76" width="184" height="58" rx="8" fill="#451a03" stroke="#fbbf24" stroke-width="1.5"/>
-  <text x="648" y="101" fill="#fef3c7" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">Safe Abstain / Reject</text>
-  <text x="648" y="119" fill="#fde68a" font-family="monospace" font-size="10" text-anchor="middle">Skip Stage-2 (1 call total)</text>
+  <!-- Mini 16:9 Desktop Mockup -->
+  <rect x="38" y="140" width="248" height="144" rx="4" fill="#EBF0F5" stroke="#64748B" stroke-width="1.2"/>
+  <rect x="38" y="140" width="248" height="18" rx="4" fill="#CBD5E1"/>
+  <rect x="38" y="158" width="44" height="126" fill="#DCE4EE"/>
+  <rect x="234" y="158" width="52" height="126" fill="#DCE4EE"/>
+  <!-- Tiny <0.15% Target Icon + Vermilion Crosshair -->
+  <rect x="198" y="196" width="12" height="10" rx="1.5" fill="#1E3A5F"/>
+  <circle cx="204" cy="201" r="10" fill="none" stroke="#C83E2B" stroke-width="1.4"/>
+  <line x1="190" y1="201" x2="218" y2="201" stroke="#C83E2B" stroke-width="1"/>
+  <line x1="204" y1="187" x2="204" y2="215" stroke="#C83E2B" stroke-width="1"/>
+  <!-- Dashed Adaptive Crop Window -->
+  <rect x="166" y="170" width="76" height="62" rx="3" fill="#C83E2B" fill-opacity="0.08" stroke="#C83E2B" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <text x="170" y="246" class="mono" font-size="9.5" font-weight="700" fill="#C83E2B">Crop frac 0.25 / 0.35</text>
 
-  <!-- Stage 2 Crop-Zoom -->
-  <rect x="556" y="168" width="184" height="114" rx="8" fill="#312e81" stroke="#818cf8" stroke-width="1.5"/>
-  <text x="648" y="192" fill="#e0e7ff" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">Stage-2 Crop-Zoom</text>
-  <text x="648" y="210" fill="#a5b4fc" font-family="monospace" font-size="10" text-anchor="middle">Fixed (0.35) / Adaptive (0.25)</text>
-  <line x1="572" y1="222" x2="724" y2="222" stroke="#4f46e5" stroke-width="1"/>
-  <text x="648" y="240" fill="#e0e7ff" font-family="sans-serif" font-size="11" font-weight="600" text-anchor="middle">Inverse Reprojection</text>
-  <text x="648" y="257" fill="#c7d2fe" font-family="monospace" font-size="10" text-anchor="middle">(L + lx, T + ly) + fallback</text>
-  <text x="648" y="273" fill="#94a3b8" font-family="sans-serif" font-size="10" text-anchor="middle">Same VLM weights reused</text>
+  <rect x="38" y="296" width="248" height="90" rx="5" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="48" y="314" class="mono" font-size="10.5" font-weight="700" fill="#1E3A5F">FrameSpec(W, H, space)</text>
+  <text x="48" y="331" class="cad-m" font-size="10">179/191 targets &lt; 0.15% screen area</text>
+  <text x="48" y="348" class="cad-m" font-size="10">50 synthetic absent-target prompts</text>
+  <text x="48" y="365" class="mono" font-size="9.5" fill="#0F766E">max_pixels = 1920 * 28 * 28</text>
 
-  <!-- Final Outcome -->
-  <rect x="772" y="128" width="124" height="78" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="1.5"/>
-  <text x="834" y="156" fill="#d1fae5" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">Dry-Run Output</text>
-  <text x="834" y="174" fill="#a7f3d0" font-family="monospace" font-size="10" text-anchor="middle">point | abstain</text>
-  <text x="834" y="192" fill="#6ee7b7" font-family="monospace" font-size="10" text-anchor="middle">+ failure taxonomy</text>
+  <!-- Center: Stage-1 + FrameSpec Contract -->
+  <rect x="334" y="88" width="262" height="196" rx="8" fill="#FFFFFF" stroke="#1E3A5F" stroke-width="1.6"/>
+  <text x="348" y="110" class="cad-h" font-size="13" font-weight="700">2. Stage-1 &amp; Contract Gate</text>
+  <text x="348" y="130" class="cad-b" font-size="11.5" font-weight="700">Qwen3-VL-4B-Instruct (Full Frame)</text>
+  <text x="348" y="147" class="cad-m" font-size="10">Isolated peak VRAM: 10,839 MB (10.59 GB)</text>
+  <text x="348" y="163" class="cad-m" font-size="10">Single-pass hit: 48.2% (92/191) | P50 2.84 s</text>
 
-  <rect x="26" y="296" width="870" height="28" rx="6" fill="#111827" stroke="#1f2937" stroke-width="1"/>
-  <text x="461" y="314" fill="#94a3b8" font-family="sans-serif" font-size="11" text-anchor="middle">Diagnostics: Separates model_localization_failure vs coordinate_conversion_failure vs parsing_failure vs missing_target</text>
+  <rect x="348" y="176" width="234" height="94" rx="5" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1"/>
+  <text x="358" y="194" class="mono" font-size="10.5" font-weight="700" fill="#1E3A5F">Strict JSON + FrameSpec</text>
+  <text x="358" y="211" class="cad-m" font-size="9.5">Spaces: permille | resized_px | original_px</text>
+  <text x="358" y="227" class="cad-m" font-size="9.5">Rejects dup keys, NaN, out-of-bounds</text>
+  <rect x="358" y="238" width="166" height="22" rx="3" fill="#FEE2E2" stroke="#C83E2B" stroke-width="1"/>
+  <text x="366" y="253" class="mono" font-size="9.5" font-weight="700" fill="#991B1B">NO SILENT EDGE CLAMPING</text>
 
-  <!-- Arrows -->
-  <line x1="162" y1="167" x2="190" y2="167" stroke="#64748b" stroke-width="1.8" marker-end="url(#arr)"/>
-  <line x1="358" y1="167" x2="386" y2="167" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arr-b)"/>
-  <path d="M 516 150 L 536 150 L 536 105 L 554 105" fill="none" stroke="#fbbf24" stroke-width="1.8" marker-end="url(#arr-r)"/>
-  <path d="M 516 184 L 536 184 L 536 224 L 554 224" fill="none" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arr-b)"/>
-  <path d="M 740 105 L 756 105 L 756 154 L 770 154" fill="none" stroke="#fbbf24" stroke-width="1.8" marker-end="url(#arr-r)"/>
-  <path d="M 740 224 L 756 224 L 756 178 L 770 178" fill="none" stroke="#34d399" stroke-width="1.8" marker-end="url(#arr-g)"/>
+  <!-- Center-Bottom: Safety Branch -->
+  <rect x="334" y="302" width="262" height="98" rx="8" fill="#FFFBEB" stroke="#B45309" stroke-width="1.6"/>
+  <text x="348" y="324" class="cad-h" font-size="12.5" font-weight="700" fill="#92400E">3. Abstention &amp; Validity Branch</text>
+  <text x="348" y="344" class="mono" font-size="10.5" fill="#78350F">located | abstain | invalid</text>
+  <text x="348" y="362" class="cad-m" font-size="10">Abstention skips Stage-2 (1.00 call)</text>
+  <text x="348" y="379" class="cad-m" font-size="10">Invalid / parse fail triggers coarse fallback</text>
+
+  <!-- Right-Top: Safe Abstain -->
+  <rect x="634" y="88" width="248" height="120" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.6"/>
+  <text x="648" y="110" class="cad-h" font-size="12.5" font-weight="700" fill="#92400E">4a. Safe Abstain / Reject</text>
+  <text x="648" y="132" class="cad-b" font-size="11.5" font-weight="700">Synthetic Absent FLR: 1/50 (2.0%)</text>
+  <text x="648" y="150" class="cad-m" font-size="10">vs UI-TARS-1.5-7B: 21/50 (42.0%)</text>
+  <text x="648" y="168" class="cad-m" font-size="10">Invalid rate: 1.7% (vs 27.0% 3B)</text>
+  <text x="648" y="186" class="mono" font-size="9.5" fill="#92400E">Zero fabricated device clicks</text>
+
+  <!-- Right-Bottom: Stage-2 Adaptive Crop-Zoom -->
+  <rect x="634" y="226" width="248" height="174" rx="8" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.8"/>
+  <rect x="634" y="226" width="248" height="28" rx="8" fill="#E6F7F5"/>
+  <rect x="634" y="244" width="248" height="10" fill="#E6F7F5"/>
+  <text x="648" y="245" class="cad-h" font-size="12.5" font-weight="700" fill="#0F766E">4b. Stage-2 Adaptive Crop-Zoom</text>
+  <text x="648" y="274" class="cad-b" font-size="11" font-weight="700">Reuses Same Loaded VLM Weights</text>
+  <text x="648" y="291" class="cad-m" font-size="10">Isolated peak: 8,746 MB (8.54 GB &lt; S1)</text>
+  <text x="648" y="308" class="mono" font-size="10" font-weight="700" fill="#0F766E">Reproject: (L + lx, T + ly)</text>
+  <rect x="648" y="320" width="220" height="66" rx="5" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1"/>
+  <text x="658" y="338" class="cad-b" font-size="10.5" font-weight="700" fill="#0F766E">Hit Rate: 48.2% -&gt; 53.4% (+5.2 pp)</text>
+  <text x="658" y="355" class="cad-m" font-size="10">Selective Acc: 50.6% -&gt; 57.3% (+6.8 pp)</text>
+  <text x="658" y="372" class="cad-m" font-size="10">19 rescued vs 9 regressed (8/8 apps)</text>
+
+  <!-- Far Right: Dry-Run Output -->
+  <rect x="916" y="148" width="220" height="184" rx="8" fill="#FFFFFF" stroke="#1E3A5F" stroke-width="1.6"/>
+  <rect x="916" y="148" width="220" height="28" rx="8" fill="#1E3A5F"/>
+  <rect x="916" y="166" width="220" height="10" fill="#1E3A5F"/>
+  <text x="930" y="167" font-family="Cambria, Georgia, serif" font-size="12.5" font-weight="700" fill="#FFFFFF">5. Dry-Run Verdict</text>
+  <text x="930" y="196" class="mono" font-size="10.5" font-weight="700" fill="#0F766E">final_outcome: point | abstain</text>
+  <text x="930" y="216" class="cad-m" font-size="10">Calls/task: 1.76 | P50: 4.11 s</text>
+  <text x="930" y="234" class="cad-m" font-size="10">Tiny icons (&lt;0.15%): 52.5%</text>
+  <line x1="930" y1="248" x2="1122" y2="248" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="930" y="268" class="cad-b" font-size="10.5" font-weight="700">SVG Spatial Replay</text>
+  <text x="930" y="285" class="cad-m" font-size="10">Interactive GitHub Pages</text>
+  <text x="930" y="302" class="cad-m" font-size="10">Held-Out v2 + Pilot switcher</text>
+  <text x="930" y="319" class="mono" font-size="9" fill="#475569">No raw screenshots bundled</text>
+
+  <!-- Bottom 5-Category Failure Taxonomy Bar -->
+  <rect x="24" y="422" width="1112" height="96" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="40" y="444" class="cad-h" font-size="12.5" font-weight="700">5-Category Failure Diagnostics &amp; Synthetic Coordinate Regression Suite (up to 5120x1440)</text>
+  <g font-family="Consolas, monospace" font-size="10" font-weight="700">
+    <rect x="40" y="458" width="204" height="42" rx="5" fill="#EFF6FF" stroke="#93C5FD"/><text x="142" y="483" text-anchor="middle" fill="#1E3A5F">model_localization_failure</text>
+    <rect x="258" y="458" width="212" height="42" rx="5" fill="#F0FDFA" stroke="#5EEAD4"/><text x="364" y="483" text-anchor="middle" fill="#0F766E">coordinate_conversion_failure</text>
+    <rect x="484" y="458" width="184" height="42" rx="5" fill="#FEF2F2" stroke="#FCA5A5"/><text x="576" y="483" text-anchor="middle" fill="#991B1B">parsing_failure</text>
+    <rect x="682" y="458" width="196" height="42" rx="5" fill="#FFFBEB" stroke="#FCD34D"/><text x="780" y="483" text-anchor="middle" fill="#92400E">ambiguous_target</text>
+    <rect x="892" y="458" width="224" height="42" rx="5" fill="#F8FAFC" stroke="#94A3B8"/><text x="1004" y="483" text-anchor="middle" fill="#334155">missing_target</text>
+  </g>
+
+  <!-- Optical Routing Arrows -->
+  <line x1="300" y1="186" x2="330" y2="186" stroke="#1E3A5F" stroke-width="2" marker-end="url(#zg-arr-navy)"/>
+  <line x1="465" y1="284" x2="465" y2="298" stroke="#1E3A5F" stroke-width="2" marker-end="url(#zg-arr-navy)"/>
+  <path d="M 596 332 L 614 332 L 614 148 L 630 148" fill="none" stroke="#B45309" stroke-width="2" marker-end="url(#zg-arr-amber)"/>
+  <path d="M 596 364 L 614 364 L 614 314 L 630 314" fill="none" stroke="#0F766E" stroke-width="2" marker-end="url(#zg-arr-teal)"/>
+  <path d="M 882 148 L 898 148 L 898 206 L 912 206" fill="none" stroke="#B45309" stroke-width="2" marker-end="url(#zg-arr-amber)"/>
+  <path d="M 882 314 L 898 314 L 898 266 L 912 266" fill="none" stroke="#0F766E" stroke-width="2" marker-end="url(#zg-arr-teal)"/>
 </svg>
