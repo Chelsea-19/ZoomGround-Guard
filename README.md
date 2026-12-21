@@ -1,5 +1,7 @@
 ﻿# ZoomGround-Guard
 
+[Read-only multi-step grounding evaluation](docs/API.md) · [Install v0.3.0](https://github.com/Chelsea-19/ZoomGround-Guard/releases/download/v0.3.0/zoomground_guard-0.3.0-py3-none-any.whl)
+
 **Training-free read-only GUI grounding safety gateway** combining strict multi-space coordinate contracts, two-stage Coarse-to-Fine **Crop-Zoom** refinement, and absent-target abstention—improving `Qwen3-VL-4B-Instruct` target hit rate from **48.2% (`92/191`) to 53.4% (`102/191`, +5.2 pp)** and selective accuracy from **50.6% to 57.3% (+6.8 pp)** across **8 professional 2K–5K applications** on a strictly disjoint `ScreenSpot-Pro` held-out benchmark (`n=191` real targets + `n=50` synthetic absent cases, NVIDIA L4), with **isolated Stage-2 peak VRAM (`8.54 GB`) strictly below Stage-1 (`10.59 GB`)** and **`1/50` (`2.0%`)** synthetic absent false localizations (vs. `21/50` on `UI-TARS-1.5-7B`).
 
 [Live Interactive Replay (Pilot + v2)](https://chelsea-19.github.io/ZoomGround-Guard/) · [Held-Out v2 Notebook](./notebooks/run_screenspot_pro_v2_eval.ipynb) · [Pilot Notebook](./notebooks/run_screenspot_pro_zoom_eval.ipynb) · [![CI](https://github.com/Chelsea-19/ZoomGround-Guard/actions/workflows/ci.yml/badge.svg)](https://github.com/Chelsea-19/ZoomGround-Guard/actions/workflows/ci.yml)
