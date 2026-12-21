@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "zoomground-guard"
-version = "0.1.0"
+version = "0.2.0"
 description = "Inference-time GUI grounding safety gateway with anchor calibration, Coarse-to-Fine Crop-Zoom, and abstention auditing."
 readme = "README.md"
 requires-python = ">=3.11"
@@ -18,3 +18,9 @@ include = ["zoomground*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+
+[project.scripts]
+zoomground-check = "zoomground.batch:main"
+
+[project.urls]
+Repository = "https://github.com/Chelsea-19/ZoomGround-Guard"

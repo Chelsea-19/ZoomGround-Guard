@@ -6,6 +6,21 @@
 
 ---
 
+## Offline quick check
+
+Validate model coordinates and return read-only points in original pixels. Run from the repository root with Python 3.11.
+
+```sh
+python -m pip install .
+zoomground-check examples/input.jsonl
+```
+
+A permille point [500,500] maps to [1920,1080] on this 4K frame. Invalid points never authorize clicks.
+
+[Input example](examples/input.jsonl) · [Releases](https://github.com/Chelsea-19/ZoomGround-Guard/releases) · [Contribute](CONTRIBUTING.md)
+
+Import `check` from `zoomground.batch` and pass a dictionary matching the example. The command reads JSON Lines from a path or stdin. Empty input or malformed records exit 1. Inspect each result for domain failures. The wheel covers offline checks. The demo assets stay in the source repository.
+
 ## Why this problem matters
 
 Compact vision-language models (`3B–7B`) frequently miss tiny toolbar icons (`<0.15%` of screen area) on `2560×1440` to `5120×1440` professional desktops (AutoCAD, Blender, Android Studio, Illustrator, Excel, Photoshop, Premiere, VS Code) because visual downsampling collapses small controls into 1–2 patches. Equally critical for computer-use safety: when a requested element does not exist, unguarded models fabricate clicks or get silently clamped onto screen borders. **ZoomGround-Guard** enforces strict read-only dry-run contracts (never automating real devices) and evaluates inference-time visual refinement with full failure taxonomy.
